@@ -1,0 +1,12 @@
+F:\WeatherForecast\WeatherForecast.Data.Entities\bin\Debug\net5.0\WeatherForecast.Data.Entities.deps.json
+F:\WeatherForecast\WeatherForecast.Data.Entities\bin\Debug\net5.0\WeatherForecast.Data.Entities.dll
+F:\WeatherForecast\WeatherForecast.Data.Entities\bin\Debug\net5.0\ref\WeatherForecast.Data.Entities.dll
+F:\WeatherForecast\WeatherForecast.Data.Entities\bin\Debug\net5.0\WeatherForecast.Data.Entities.pdb
+F:\WeatherForecast\WeatherForecast.Data.Entities\obj\Debug\net5.0\WeatherForecast.Data.Entities.GeneratedMSBuildEditorConfig.editorconfig
+F:\WeatherForecast\WeatherForecast.Data.Entities\obj\Debug\net5.0\WeatherForecast.Data.Entities.AssemblyInfoInputs.cache
+F:\WeatherForecast\WeatherForecast.Data.Entities\obj\Debug\net5.0\WeatherForecast.Data.Entities.AssemblyInfo.cs
+F:\WeatherForecast\WeatherForecast.Data.Entities\obj\Debug\net5.0\WeatherForecast.Data.Entities.csproj.CoreCompileInputs.cache
+F:\WeatherForecast\WeatherForecast.Data.Entities\obj\Debug\net5.0\WeatherForecast.Data.Entities.dll
+F:\WeatherForecast\WeatherForecast.Data.Entities\obj\Debug\net5.0\ref\WeatherForecast.Data.Entities.dll
+F:\WeatherForecast\WeatherForecast.Data.Entities\obj\Debug\net5.0\WeatherForecast.Data.Entities.pdb
+F:\WeatherForecast\WeatherForecast.Data.Entities\obj\Debug\net5.0\WeatherForecast.Data.Entities.csproj.AssemblyReference.cache

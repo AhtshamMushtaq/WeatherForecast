@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "sCzEzjNGQaB7Ob/+mTcNN4tA3YPZ6xEs5KNSQcPTM0Aznstfzbae5w+t/lGVGRyTwrA4nWVK7U2C3MwsqTOnCA==",
+  "success": true,
+  "projectFilePath": "F:\\WeatherForecast\\WeatherForecast.Data.Entities\\WeatherForecast.Data.Entities.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ayesha\\.nuget\\packages\\mongodb.bson\\2.14.1\\mongodb.bson.2.14.1.nupkg.sha512",
+    "C:\\Users\\Ayesha\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\5.0.0\\system.runtime.compilerservices.unsafe.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
